@@ -1,0 +1,17 @@
+/* Identidad del cliente. Es el único archivo donde se definen colores,
+   tipografías y formas; el resto del CSS solo usa estas variables. */
+:root {
+  --color-fondo: #ffffff;
+  --color-superficie: #f5f5f4;
+  --color-texto: #1c1c1e;
+  --color-suave: #56565c;
+  --color-borde: #dcdcda;
+  --color-acento: #1f2937;
+  --color-sobre-acento: #ffffff;
+
+  --fuente-titulos: system-ui, sans-serif;
+  --fuente-texto: system-ui, sans-serif;
+
+  --radio: 12px;
+  --ancho-maximo: 1040px;
+}

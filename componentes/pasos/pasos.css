@@ -1,0 +1,9 @@
+/* ===== pasos ===== */
+.pasos { counter-reset: paso; }
+.pasos__item { counter-increment: paso; }
+.pasos__item::before {
+  content: counter(paso); display: grid; place-items: center;
+  width: 2.5rem; height: 2.5rem; margin-bottom: 1rem; border-radius: var(--radio);
+  background: var(--color-acento); color: var(--color-sobre-acento); font-weight: 700;
+}
+.pasos__item p { color: var(--color-suave); }

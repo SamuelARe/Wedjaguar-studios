@@ -1,0 +1,6 @@
+/* ===== encabezado ===== */
+.encabezado { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1.5rem; padding-block: 1rem; }
+.encabezado__marca { font: 700 1.2rem var(--fuente-titulos); text-decoration: none; }
+.encabezado__menu { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.encabezado__menu a { padding-block: .6rem; text-decoration: none; }
+.encabezado__menu a:hover { text-decoration: underline; text-underline-offset: .3em; }

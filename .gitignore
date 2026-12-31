@@ -1,0 +1,15 @@
+# Secretos y datos privados: nunca se suben
+.env
+.env.*
+privado/
+*.pem
+*.key
+
+# Generados y sistema
+.vista-previa/
+node_modules/
+videos/out/
+.DS_Store
+Thumbs.db
+*.log
+.claude/settings.local.json
