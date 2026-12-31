@@ -8,7 +8,7 @@ Centro de operaciones de un estudio que crea webs y apps para negocios. Responde
 2. **No cambies un diseño existente sin autorización**: ni el de la web del estudio ni uno aprobado por un cliente. Si ves una mejora, propónla.
 3. **No inventes** clientes, proyectos, textos comerciales, precios, testimonios, cifras ni datos de contacto. Lo que falte queda como marcador `[[ASI]]` en el HTML o «Pendiente» en el brief, y se pregunta.
 4. **El repositorio es público.** Nunca guardes datos privados de clientes, contratos, pagos, contraseñas ni claves.
-5. **La raíz es la web en línea.** GitHub Pages publica `main`. No muevas `index.html`, `manifest.json`, `sw.js` ni los iconos, y añade a `exclude` en `_config.yml` toda carpeta o archivo interno nuevo de la raíz.
+5. **La raíz es la web en línea.** GitHub Pages publica `main`. No muevas `index.html`, `web/`, `manifest.json`, `sw.js` ni los iconos, y añade a `exclude` en `_config.yml` toda carpeta o archivo interno nuevo de la raíz.
 6. **Sin dependencias por defecto.** HTML, CSS y, si hace falta, JavaScript nativo. Un framework, librería o servicio externo requiere una necesidad concreta y aprobación. Excepción aprobada: Remotion, solo dentro de `videos/`.
 7. **No publiques** una web de cliente sin su autorización.
 
