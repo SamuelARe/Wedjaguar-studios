@@ -24,6 +24,7 @@ npm run exportar -- presentacion-vertical out/presentacion-vertical.mp4
 |---|---|
 | `presentacion-vertical` | 1080 × 1920, 6 s, sin sonido (historias, Reels) |
 | `presentacion-horizontal` | 1920 × 1080, 6 s, sin sonido (web, YouTube) |
+| `anuncio-tiktok` | 1080 × 1920, 25 s, con voz, música y subtítulos. El texto y los tiempos están en `src/guion.js` |
 
 - Para otra pieza, reutiliza `Presentacion` con otros textos, logo y colores en `src/Videos.jsx`. No inventes contenido de clientes.
 - Logos, imágenes y fuentes van en `public/`; `out/` no se sube a GitHub.

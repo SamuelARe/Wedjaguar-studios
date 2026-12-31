@@ -1,4 +1,6 @@
 import { Composition } from 'remotion';
+import { Anuncio } from './Anuncio.jsx';
+import { DURACION } from './guion.js';
 import { Presentacion } from './Presentacion.jsx';
 
 // Registro de todos los vídeos. El id es el nombre que se usa al exportar.
@@ -19,5 +21,7 @@ export const Videos = () => (
       width={1080} height={1920} fps={30} durationInFrames={180} />
     <Composition id="presentacion-horizontal" component={Presentacion} defaultProps={estudio}
       width={1920} height={1080} fps={30} durationInFrames={180} />
+    <Composition id="anuncio-tiktok" component={Anuncio}
+      width={1080} height={1920} fps={30} durationInFrames={DURACION} />
   </>
 );
