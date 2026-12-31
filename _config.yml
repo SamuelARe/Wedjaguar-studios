@@ -1,0 +1,13 @@
+# GitHub Pages publica la raíz de este repositorio como la web del estudio.
+# Todo lo que sea interno debe estar en esta lista para que NO se publique.
+# Ojo: excluirlo de la web no lo oculta; el repositorio sigue siendo público.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - componentes
+  - docs
+  - herramientas
+  - plantillas
+  - proyectos
+  - node_modules
+  - vendor

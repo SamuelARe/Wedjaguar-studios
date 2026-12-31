@@ -1,0 +1,5 @@
+/* ===== hero ===== */
+.hero { padding-block: clamp(3rem, 12vw, 7rem); background: var(--color-superficie); }
+.hero h1 { max-width: 20ch; }
+.hero__texto { max-width: 55ch; font-size: 1.15rem; color: var(--color-suave); }
+.hero__acciones { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }

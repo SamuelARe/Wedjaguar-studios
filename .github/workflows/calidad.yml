@@ -1,0 +1,22 @@
+name: Calidad
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Probar las herramientas
+        run: node --test herramientas/revisar.test.mjs
+      - name: Revisar las webs
+        run: node herramientas/revisar.mjs
+      - name: Comprobar que la plantilla se monta
+        run: node herramientas/crear.mjs ci/prueba && node herramientas/revisar.mjs ci/prueba

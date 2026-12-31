@@ -1,0 +1,4 @@
+/* ===== preguntas ===== */
+.pregunta { border-bottom: 1px solid var(--color-borde); }
+.pregunta summary { padding-block: 1rem; font-weight: 700; cursor: pointer; }
+.pregunta p { max-width: 65ch; color: var(--color-suave); }
