@@ -1,31 +1,36 @@
 # Identidad de WedJaguar Studios
 
-Recogida de la web actual (`index.html`), que es la referencia. Este documento la describe; no autoriza a cambiarla. Se aplica a las piezas del estudio, no a las webs de clientes: cada cliente tiene la suya en `sitio/css/marca.css`.
+Se aplica a las piezas del estudio, no a las webs de clientes: cada cliente tiene la suya en `sitio/css/marca.css`. La referencia es la web (`index.html` y `web/estilos.css`).
+
+## Idea
+
+Jaguar y píxel: el amarillo es la piel, las manchas negras están hechas de los mismos píxeles que la corona del logo. Los píxeles construyen páginas, igual que el estudio. Esa es la única decoración; todo lo demás es sobrio.
 
 ## Colores
 
-| Uso | Variable | Claro | Oscuro |
-|---|---|---|---|
-| Fondo | `--bg` | `#f6f5f2` | `#0a0a0b` |
-| Texto | `--ink` | `#0d0d0e` | `#f5f5f2` |
-| Texto suave | `--mut` | `#55555c` | `#a3a3ab` |
-| Tarjetas | `--card` | `#ffffff` | `#141416` |
-| Líneas | `--line` | `#deddd8` | `#2a2a2f` |
-| Acento | `--acc` | `#ffc928` | `#ffc928` |
-| Texto sobre acento | `--onacc` | `#111111` | `#111111` |
+| Uso | Valor |
+|---|---|
+| Amarillo, protagonista en grandes superficies | `#ffc928` |
+| Negro | `#000000` |
+| Blanco | `#ffffff` |
+| Ámbar, solo en el centro de las manchas | `#e29500` |
+| Verde, solo en el botón flotante de WhatsApp | `#0b6b3a` |
 
-El amarillo funciona como fondo con texto oscuro. Sobre fondo claro no tiene contraste suficiente para texto: en piezas nuevas, no lo uses así.
+Sobre amarillo, el texto va en negro. El amarillo solo se usa como texto sobre negro; sobre blanco no se lee.
 
 ## Tipografía
 
-- Títulos y precios: **Chakra Petch**, 700, y cursiva para la marca y los énfasis.
-- Texto y botones: **Manrope**, 400, 600 y 800.
+Una sola familia, **Saira** (licencia OFL, en `web/fuentes/`), con contraste de ancho y peso: títulos anchos y gruesos (112 %, 800), textos muy grandes condensados (75 %, 800) y cuerpo normal (400).
 
 ## Logo
 
-Panda con corona y el nombre «WedJaguar Studios», en blanco y negro. Archivos: `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` y `apple-touch-icon.png`. No lo deformes, recolorees ni redibujes.
+Panda con corona y el nombre «WedJaguar Studios». En blanco sobre negro. Archivos: `web/img/logo.webp`, `web/img/logo-horizontal.webp` y los iconos de la raíz. No lo deformes, recolorees ni redibujes.
 
-## Formas y voz
+## Formas y movimiento
 
-- Esquinas redondeadas: 12 px en botones, 16 a 22 px en tarjetas y paneles.
-- Español cercano, tratando de «tú». Frases cortas, centradas en el negocio del cliente, sin tecnicismos.
+- Esquinas cortadas en diagonal, como la placa del logo. Solo los teléfonos y el botón flotante son redondeados.
+- Un único momento animado: los píxeles forman la piel y construyen la página del teléfono. Sin apariciones al desplazarse. Con `prefers-reduced-motion` todo queda quieto.
+
+## Voz
+
+Español cercano, tratando de «tú». Frases cortas, centradas en el negocio del cliente, sin tecnicismos.

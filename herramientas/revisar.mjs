@@ -165,7 +165,7 @@ function principal() {
 
   if (!id) {
     const lista = readdirSync(RAIZ, { withFileTypes: true })
-      .filter((e) => e.isFile() && !e.name.startsWith('.')).map((e) => join(RAIZ, e.name));
+      .filter((e) => e.isFile() && !e.name.startsWith('.')).map((e) => join(RAIZ, e.name)).concat(archivos(join(RAIZ, 'web')));
     mostrar('Web del estudio', revisarSitio(RAIZ, { lista }));
   }
   for (const proyecto of proyectos) {

@@ -31,6 +31,7 @@ La web de un cliente **no** se publica al fusionar en este repositorio: `proyect
 
 Se publica sola al fusionar en `main`.
 
-- La raíz contiene la web en línea: no muevas ni renombres `index.html`, `manifest.json`, `sw.js` ni los iconos.
-- Si cambias iconos o `manifest.json`, sube la versión de caché en `sw.js` (`wedjaguar-v1` → `wedjaguar-v2`); si no, quien ya visitó la web seguirá viendo los antiguos.
+- La raíz contiene la web en línea: no muevas ni renombres `index.html`, `web/`, `manifest.json`, `sw.js` ni los iconos.
+- Si cambias una imagen, una fuente o un icono sin cambiarle el nombre, sube la versión de caché en `sw.js` (`wedjaguar-v2` → `wedjaguar-v3`); si no, quien ya visitó la web seguirá viendo el antiguo. HTML, CSS y JavaScript se actualizan solos.
+- Si añades o quitas archivos de `web/`, actualiza la lista `ASSETS` de `sw.js`: con uno inexistente, la app deja de actualizarse.
 - Todo archivo o carpeta interna nueva en la raíz debe añadirse a `exclude` en `_config.yml`.

@@ -4,7 +4,7 @@ Centro de operaciones del estudio: nuestra web, los proyectos de clientes y lo q
 
 | Ruta | Contenido |
 |---|---|
-| `index.html`, `manifest.json`, `sw.js`, iconos | Web del estudio, **en línea** desde `main` |
+| `index.html`, `web/`, `manifest.json`, `sw.js`, iconos | Web del estudio, **en línea** desde `main` |
 | [`proyectos/`](proyectos/README.md) | Webs de clientes y su estado |
 | [`plantillas/`](plantillas/README.md) | Puntos de partida |
 | [`componentes/`](componentes/README.md) | Secciones reutilizables |
