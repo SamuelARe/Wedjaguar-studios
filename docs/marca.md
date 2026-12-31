@@ -24,7 +24,7 @@ Una sola familia, **Saira** (licencia OFL, en `web/fuentes/`), con contraste de 
 
 ## Logo
 
-Panda con corona y el nombre «WedJaguar Studios». En blanco sobre negro. Archivos: `web/img/logo.webp`, `web/img/logo-horizontal.webp` y los iconos de la raíz. No lo deformes, recolorees ni redibujes.
+Panda con corona y el nombre «WedJaguar Studios». En la web va siempre **oscuro sobre fondo claro o amarillo** (clase `logo`), por decisión del estudio; no uses la versión blanca sobre placa negra. Archivos: `web/img/logo.webp`, `web/img/logo-horizontal.webp` y los iconos de la raíz. No lo deformes, recolorees ni redibujes.
 
 ## Formas y movimiento
 
