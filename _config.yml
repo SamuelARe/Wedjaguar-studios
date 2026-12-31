@@ -9,5 +9,6 @@ exclude:
   - herramientas
   - plantillas
   - proyectos
+  - videos
   - node_modules
   - vendor

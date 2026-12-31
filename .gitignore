@@ -8,6 +8,7 @@ privado/
 # Generados y sistema
 .vista-previa/
 node_modules/
+videos/out/
 .DS_Store
 Thumbs.db
 *.log

@@ -8,13 +8,14 @@ Centro de operaciones del estudio: nuestra web, los proyectos de clientes y lo q
 | [`proyectos/`](proyectos/README.md) | Webs de clientes y su estado |
 | [`plantillas/`](plantillas/README.md) | Puntos de partida |
 | [`componentes/`](componentes/README.md) | Secciones reutilizables |
+| [`videos/`](videos/README.md) | Vídeos con Remotion |
 | `herramientas/` | Crear, listar y revisar proyectos |
 | `docs/` | [Metodología](docs/metodologia.md), [publicación](docs/publicacion.md) y [marca](docs/marca.md) |
 | [`CLAUDE.md`](CLAUDE.md) | Reglas permanentes de trabajo |
 
 ## Uso
 
-Solo hace falta Node.js 22 o posterior. No hay nada que instalar.
+Solo hace falta Node.js 22 o posterior. No hay nada que instalar, salvo para hacer [vídeos](videos/README.md).
 
 Crear un proyecto:
 
